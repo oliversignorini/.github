@@ -18,3 +18,11 @@ body:
     id: done
     attributes: { label: Done when, description: "Checkable conditions. Each one a test or something you can see.", placeholder: "- [ ] ..." }
     validations: { required: true }
+  - type: textarea
+    id: verify
+    attributes: { label: "How to verify (tests to run, user flow to drive)", description: "The commands to run, and the clicks or calls that show it works.", placeholder: "- [ ] pnpm test:unit\n- [ ] Open /inbox, press Done, the card goes" }
+    validations: { required: true }
+  - type: dropdown
+    id: size
+    attributes: { label: Size, description: "Agent time: S up to 1 hour, M up to 2, L up to 4. Slipway sets the job's time and cost limits from it.", options: [S, M, L] }
+    validations: { required: true }
